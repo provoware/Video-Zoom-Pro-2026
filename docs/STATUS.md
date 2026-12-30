@@ -103,3 +103,6 @@ Alle Übernahmen regulär, ohne Force-Push und ohne Abschwächung einer Pflichtp
 Branch dieses reinen Nachweisabgleichs: `docs/ui-integration-evidence`, Basis `2eec90242b9477c2f41e0af690e0a35f5e287620`; neuer Dokumentations-HEAD/PR und seine vollständige Nachprüfung stehen im PR. Produktdateien unverändert. Vor weiteren Mutationen Nutzer-Input, main-HEAD und offene PRs erneut lesen.
 
 `docs/TODO.md` bleibt allein operativ. Bedienfunktionen erledigt; UX-04b (freigegebene Pixelreferenz, Verlaufspixel/Farbsehprüfung) bleibt sichtbar offen. Danach Architektur-/Sicherheitsbewertungen, QA-FINAL, Rechte-/Lizenzentscheidung und eingefrorener Releasekandidat. Echte Kubuntu-/Nutzer-Endabnahme ausdrücklich zuletzt. Stable: NEIN.
+
+
+CI-Optimierung 2026-12-30: Überholte PR-Läufe dürfen abgebrochen werden; Main und manuelle Läufe bleiben unabhängig. Vollständige CI auf 4630551389684b166d7fd8445d33e8756a125b4e (52653166690) erfolgreich. Tatsächlicher Abbruch eines überholten Laufs und CI des Dokumentationsstands noch nachzuweisen. Keine Testentfernung, keine Stable-Freigabe.
