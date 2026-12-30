@@ -186,3 +186,6 @@ Für Audio und Bilder lässt sich **Automatisch** getrennt ausschalten. Dann WAV
 Beim Beenden stoppt der eigene Worker kontrolliert, speichert und schließt seinen Server. Auch das letzte geschlossene Browserfenster (mit kurzer Wartezeit für Neuladen) und SIGINT/SIGTERM/SIGHUP lösen den Abschluss aus. Bei Speicherfehlern bleibt der Server mit verständlicher Meldung offen. Stromausfall und SIGKILL erlauben keinen Abschluss; atomare Journale sichern den letzten bestätigten Stand.
 
 Ressourcenschonung: unveränderte vorbereitete Eingänge ohne erneute Vollanalyse, Sensorabfragen höchstens alle fünf Sekunden, Statusdatei höchstens pro Sekunde außer Phasenwechsel/Abschluss, Browserstatus im Leerlauf alle fünf Sekunden und längere Scanpausen bis mindestens 60 Sekunden bei unverändertem Eingang. Vor jedem Render werden Quellen weiterhin vollständig geprüft. Die vorhandenen CPU-/RAM-Grenzen bleiben Pflicht.
+
+
+CI-Optimierung 2026-12-30: Überholte PR-Läufe dürfen abgebrochen werden; Main und manuelle Läufe bleiben unabhängig. Vollständige CI auf 4630551389684b166d7fd8445d33e8756a125b4e (52653166690) erfolgreich. Tatsächlicher Abbruch eines überholten Laufs und CI des Dokumentationsstands noch nachzuweisen. Keine Testentfernung, keine Stable-Freigabe.
